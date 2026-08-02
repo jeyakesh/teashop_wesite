@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billing | Namma Kadai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header peach-bg">
+    <nav class="navbar">
+      <a class="brand" href="index.html">Namma Kadai</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="billing.html">Billing</a>
+      </div>
+    </nav>
+    <div class="page-title">
+      <p class="eyebrow">Billing</p>
+      <h1>Simple order billing page</h1>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section billing-layout">
+      <form class="billing-form" id="billing-form">
+        <label for="customer">Customer Name</label>
+        <input id="customer" type="text" placeholder="Enter customer name">
+
+        <label for="item">Select Item</label>
+        <select id="item">
+          <option>Classic Tea - Rs. 20</option>
+          <option>Ginger Tea - Rs. 25</option>
+          <option>Masala Tea - Rs. 30</option>
+          <option>Samosa - Rs. 18</option>
+          <option>Vada - Rs. 15</option>
+          <option>Biscuit Pack - Rs. 12</option>
+        </select>
+
+        <label for="quantity">Quantity</label>
+        <input id="quantity" type="number" min="1" value="1">
+
+        <label for="payment">Payment Method</label>
+        <select id="payment">
+          <option>Cash</option>
+          <option>UPI</option>
+          <option>Card</option>
+        </select>
+
+        <button class="button primary" type="submit">Generate Bill</button>
+      </form>
+
+      <div class="bill-preview">
+        <h2>Sample Bill</h2>
+        <div class="bill-row"><span>Customer</span><span id="bill-customer">Walk-in Guest</span></div>
+        <div class="bill-row"><span>Item</span><span id="bill-item">Masala Tea</span></div>
+        <div class="bill-row"><span>Quantity</span><span id="bill-quantity">2</span></div>
+        <div class="bill-row"><span>Payment</span><span id="bill-payment">Cash</span></div>
+        <div class="bill-row"><span>Subtotal</span><span id="bill-subtotal">Rs. 60</span></div>
+        <div class="bill-row"><span>Service</span><span id="bill-service">Rs. 5</span></div>
+        <div class="bill-row total"><span>Total</span><span id="bill-total">Rs. 65</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fast and simple billing for a smooth tea-time experience.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

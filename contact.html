@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Namma Kadai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header soft-green-bg">
+    <nav class="navbar">
+      <a class="brand" href="index.html">Namma Kadai</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="billing.html">Billing</a>
+      </div>
+    </nav>
+    <div class="page-title">
+      <p class="eyebrow">Contact</p>
+      <h1>We’d love to hear from you</h1>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section contact-grid">
+      <div class="info-card">
+        <h2>Visit or call us</h2>
+        <p><strong>Address:</strong> 12 Market Street, Chennai</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Email:</strong> hello@nallakadai.com</p>
+        <p><strong>Hours:</strong> 7:00 AM to 9:00 PM</p>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Your email">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Tell us how we can help"></textarea>
+
+        <button class="button primary" type="submit">Send Message</button>
+        <p class="form-note" id="contact-note" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Reach out any time for orders, feedback, or catering details.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
